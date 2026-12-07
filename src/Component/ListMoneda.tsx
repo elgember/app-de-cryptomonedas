@@ -1,3 +1,5 @@
+'use client'
+
 import { CardMoneda } from "./CardMoneda";
 import { Coin } from '../Types/Coin';
 

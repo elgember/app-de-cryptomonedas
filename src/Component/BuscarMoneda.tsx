@@ -1,3 +1,5 @@
+'use client'
+
 import { Coin } from '../Types/Coin';
 import { Icon } from '@iconify/react';
 

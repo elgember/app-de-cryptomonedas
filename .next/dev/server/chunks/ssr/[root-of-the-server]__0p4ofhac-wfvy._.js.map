@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///Users/mac/Documents/proyect-crypto-moneda/crypto-moneda/app/page.tsx"],"sourcesContent":["\n\nexport default function HomePage() {\n    return (\n        <main>\n            <h1>Bienvenido al panel principal</h1>\n            \n        </main>\n    )\n}"],"names":["HomePage"],"mappings":";;;;;;AAEe,SAASA;IACpB,qBACI,8OAAC;kBACG,cAAA,8OAAC;sBAAG;;;;;;;;;;;AAIhB"}}]
+}
